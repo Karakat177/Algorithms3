@@ -1,0 +1,115 @@
+{
+  "results": [
+    {
+      "graph_id": 0,
+      "input_stats": {
+        "vertices": 10,
+        "edges": 10
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 1
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 2
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 3
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "weight": 4
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "weight": 5
+          },
+          {
+            "from": "F",
+            "to": "G",
+            "weight": 6
+          },
+          {
+            "from": "G",
+            "to": "H",
+            "weight": 7
+          },
+          {
+            "from": "H",
+            "to": "I",
+            "weight": 8
+          },
+          {
+            "from": "I",
+            "to": "J",
+            "weight": 9
+          }
+        ],
+        "total_cost": 45,
+        "operations_count": 9,
+        "execution_time_ms": 0
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 1
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 2
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 3
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "weight": 4
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "weight": 5
+          },
+          {
+            "from": "F",
+            "to": "G",
+            "weight": 6
+          },
+          {
+            "from": "G",
+            "to": "H",
+            "weight": 7
+          },
+          {
+            "from": "H",
+            "to": "I",
+            "weight": 8
+          },
+          {
+            "from": "I",
+            "to": "J",
+            "weight": 9
+          }
+        ],
+        "total_cost": 45,
+        "operations_count": 9,
+        "execution_time_ms": 0
+      }
+    }
+  ]
+}

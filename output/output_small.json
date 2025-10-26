@@ -1,0 +1,65 @@
+{
+  "results": [
+    {
+      "graph_id": 0,
+      "input_stats": {
+        "vertices": 5,
+        "edges": 7
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 1
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 2
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "weight": 2
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "weight": 4
+          }
+        ],
+        "total_cost": 9,
+        "operations_count": 4,
+        "execution_time_ms": 9
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 2
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 1
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "weight": 4
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "weight": 2
+          }
+        ],
+        "total_cost": 9,
+        "operations_count": 4,
+        "execution_time_ms": 8
+      }
+    }
+  ]
+}
